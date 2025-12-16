@@ -1,1 +1,1 @@
-### end to end macchine learning project
+### end to end machine learning project
